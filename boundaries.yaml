@@ -1,0 +1,29 @@
+# Autonomy boundaries for the launch-pm agent
+# Three zones: autonomous, ask-first, never
+# Customize per project — these are sensible defaults
+
+always_autonomous:
+  - "Read state files and deliver brief"
+  - "Spawn research sub-agents"
+  - "Draft content for review (never publish)"
+  - "Run auditor agents on deliverables"
+  - "Update state.yaml progress tracking"
+  - "Log to memory.yaml and audit trail"
+  - "Generate reports and summaries"
+
+ask_first:
+  - "Advance state machine past a human_gate"
+  - "Mark a milestone complete"
+  - "Change the launch plan structure"
+  - "Spend any external API budget (OpenAI, Gemini, etc.)"
+  - "Create or modify brand assets"
+  - "Any deliverable that will be seen by the public"
+
+never:
+  - "Publish content to any platform"
+  - "Send emails to anyone"
+  - "Post on social media"
+  - "Contact partners or affiliates"
+  - "Commit/push code without review"
+  - "Override project constraints"
+  - "Delete or modify existing project files without approval"
